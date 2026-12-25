@@ -14,6 +14,8 @@ PROJECTS = [
 ]
 START = "<!-- project-updates:start -->"
 END = "<!-- project-updates:end -->"
+EN_START = "<!-- english-updates:start -->"
+EN_END = "<!-- english-updates:end -->"
 
 def api(path):
     request = Request("https://api.github.com/" + path, headers={"Accept":"application/vnd.github+json","User-Agent":"vanyu-profile"})
@@ -53,12 +55,18 @@ def render(fetch=api, language="en"):
     return render_rows(collect(fetch), language)
 
 
-def update(text, data):
-    if text.count(START) != 1 or text.count(END) != 1 or text.index(START) > text.index(END):
+def update(text, data, start=START, end=END):
+    if text.count(start) != 1 or text.count(end) != 1 or text.index(start) > text.index(end):
         raise ValueError("Expected exactly one ordered pair of update markers")
-    before, tail = text.split(START, 1)
-    _, after = tail.split(END, 1)
-    return before + START + "\n" + data + "\n" + END + after
+    before, tail = text.split(start, 1)
+    _, after = tail.split(end, 1)
+    return before + start + "\n" + data + "\n" + end + after
+
+def update_profile(text, rows):
+    """Refresh both languages on the same profile page."""
+    return update(update(text, render_rows(rows, "zh")),
+                  render_rows(rows, "en"), EN_START, EN_END)
+
 
 if __name__ == "__main__":
     root = Path(__file__).resolve().parents[1]
@@ -69,7 +77,7 @@ if __name__ == "__main__":
     for filename, language in [("README.md", "zh"), ("README.en.md", "en")]:
         path = root / filename
         old = path.read_text(encoding="utf-8")
-        new = update(old, render_rows(rows, language))
+        new = update_profile(old, rows) if language == "zh" else update(old, render_rows(rows, language))
         if new != old:
             edits.append((path, new))
     for path, new in edits:
