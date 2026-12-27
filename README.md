@@ -28,7 +28,7 @@ I build small, practical tools, explore AI-assisted development and self-hosted 
 <!-- english-updates:start -->
 | Project | Last commit (UTC) | Stars | Forks |
 | --- | --- | ---: | ---: |
-| [Blog](https://github.com/vanyu-hk/vanyu-hk.github.io) | [2026-12-26](https://github.com/vanyu-hk/vanyu-hk.github.io/commit/1275cc841528020a2ce92f540c6befc9c7d10e3b) | 0 | 0 |
+| [Blog](https://github.com/vanyu-hk/vanyu-hk.github.io) | [2026-12-27](https://github.com/vanyu-hk/vanyu-hk.github.io/commit/f9729962495ed16ca58aaebe684a0dec7430837e) | 0 | 0 |
 | [Vanyu Skill](https://github.com/vanyu-hk/vanyu-skill) | [2026-12-25](https://github.com/vanyu-hk/vanyu-skill/commit/7a999835c54104c5239cdd57f9cb4b51f4745128) | 0 | 0 |
 | [Subscription Converter](https://github.com/vanyu-hk/subscription-converter) | [2026-12-22](https://github.com/vanyu-hk/subscription-converter/commit/a3e419cd900e0d52d9f92e7dcfaf82ac370bf09e) | 0 | 0 |
 <!-- english-updates:end -->
@@ -65,7 +65,7 @@ Refreshed daily by GitHub Actions using public repository data only. Dates link 
 <!-- project-updates:start -->
 | 项目 | 最新提交（UTC） | 星标 | Fork 数 |
 | --- | --- | ---: | ---: |
-| [博客](https://github.com/vanyu-hk/vanyu-hk.github.io) | [2026-12-26](https://github.com/vanyu-hk/vanyu-hk.github.io/commit/1275cc841528020a2ce92f540c6befc9c7d10e3b) | 0 | 0 |
+| [博客](https://github.com/vanyu-hk/vanyu-hk.github.io) | [2026-12-27](https://github.com/vanyu-hk/vanyu-hk.github.io/commit/f9729962495ed16ca58aaebe684a0dec7430837e) | 0 | 0 |
 | [Vanyu Skill](https://github.com/vanyu-hk/vanyu-skill) | [2026-12-25](https://github.com/vanyu-hk/vanyu-skill/commit/7a999835c54104c5239cdd57f9cb4b51f4745128) | 0 | 0 |
 | [订阅转换工具](https://github.com/vanyu-hk/subscription-converter) | [2026-12-22](https://github.com/vanyu-hk/subscription-converter/commit/a3e419cd900e0d52d9f92e7dcfaf82ac370bf09e) | 0 | 0 |
 <!-- project-updates:end -->
