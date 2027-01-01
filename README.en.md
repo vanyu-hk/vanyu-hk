@@ -27,8 +27,8 @@ I build small, practical tools, explore AI-assisted development and self-hosted 
 <!-- project-updates:start -->
 | Project | Last commit (UTC) | Stars | Forks |
 | --- | --- | ---: | ---: |
-| [Blog](https://github.com/vanyu-hk/vanyu-hk.github.io) | [2026-12-31](https://github.com/vanyu-hk/vanyu-hk.github.io/commit/343a45afa137758ba1a19695fd4be9b4e900c451) | 0 | 0 |
-| [Vanyu Skill](https://github.com/vanyu-hk/vanyu-skill) | [2026-12-25](https://github.com/vanyu-hk/vanyu-skill/commit/7a999835c54104c5239cdd57f9cb4b51f4745128) | 0 | 0 |
+| [Blog](https://github.com/vanyu-hk/vanyu-hk.github.io) | [2027-01-01](https://github.com/vanyu-hk/vanyu-hk.github.io/commit/3262ef790c42f4047a4f40f2308a1c0ec9188500) | 0 | 0 |
+| [Vanyu Skill](https://github.com/vanyu-hk/vanyu-skill) | [2027-01-01](https://github.com/vanyu-hk/vanyu-skill/commit/937ed8f32edf2432970c2d8f3681f748cb166085) | 0 | 0 |
 | [Subscription Converter](https://github.com/vanyu-hk/subscription-converter) | [2026-12-22](https://github.com/vanyu-hk/subscription-converter/commit/a3e419cd900e0d52d9f92e7dcfaf82ac370bf09e) | 0 | 0 |
 <!-- project-updates:end -->
 
